@@ -1,5 +1,6 @@
 // Feigin EMS to Claude boundary: synthetic-only preflight. No network or tenant grants.
-// Real source on OVH binds localhost and requires a separately authorized tunnel/proxy.
+// Operational source: AWS IoT-new/Acrel through the existing authorized scoped read-only gateway.
+// This synthetic-only preflight grants no AWS, EMS, tenant, network, or production access.
 import crypto from 'node:crypto';
 const SCOPE_FIELDS = ['tenant_id','project_id','object_id','meter_id'];
 export function authorizeEmsRequest({enabled,authenticatedScope,requestedScope,source='SYNTHETIC',exportApproved=false}={}) {
