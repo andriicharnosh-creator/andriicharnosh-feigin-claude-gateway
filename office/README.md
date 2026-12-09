@@ -1,3 +1,5 @@
+> **HISTORICAL DOCUMENTATION (2026-12-08):** The OVH host, SSH and deployment instructions below are superseded. Do not reconnect to OVH, deploy or use it as an EMS fallback. The operational EMS source is AWS IoT-new/Acrel via an authorized read-only interface, with runtime verification still required. This README records the earlier MVP and is not the current Office production runbook.
+
 # Feigin Office Panel — MVP (ta sesja)
 
 ## Co to jest
