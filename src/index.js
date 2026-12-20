@@ -25,9 +25,9 @@ const MODEL = 'claude-sonnet-4-6';
 const FEIGIN_SYSTEM = `You are Claude, an AI assistant integrated into the Feigin Electric operational system.
 
 ## FEIGIN ELECTRIC
-Company: FEIGIN ELECTRIC SP. Z O.O. | NIP: 9512603226
-ul. Bekasow 74, 02-803 Warszawa | office@feiginelectric.com
-CEO: Andrew Charnosh, Vice Prezes Zarzadu
+Company: Feigin Electric Andrii Charnosh | NIP: 5361972715 | REGON: 526060147
+Bekasów 74, 02-803 Warszawa | office@feiginelectric.com
+Owner: Andrew Charnosh (Andrzej Czarnosz)
 
 ## Core Doctrine
 Measure → Understand → Decide → Optimise → Verify.
@@ -113,7 +113,7 @@ app.get('/health', (_, res) => res.json({
 }));
 
 app.get('/context', auth, (_, res) => res.json({
-  model: MODEL, company: 'Feigin Electric Sp. z o.o.',
+  model: MODEL, company: 'Feigin Electric Andrii Charnosh',
   shared_state: 'Drive: FEIGIN_SHARED_STATE.json (Feigin Claude Outputs 2026-07)',
   mcp_server: 'https://feigin-mcp-server-production.up.railway.app/mcp'
 }));
